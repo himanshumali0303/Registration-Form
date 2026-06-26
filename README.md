@@ -1,16 +1,75 @@
-# React + Vite
+<img width="1063" height="599" alt="Screenshot (225)" src="https://github.com/user-attachments/assets/0f247b15-d39f-469c-aab8-66bf54d213c6" />
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-Currently, two official plugins are available:
+# 📝 Login & Signup UI
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+A modern Login and Signup interface built with React.js. The project demonstrates component-based UI development with a clean and  authentication design.
 
-## React Compiler
+## 🚀 Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Login Form
+- Signup Form
+- Toggle Between Login & Signup
+- Clean User Interface
+- Mobile Friendly
 
-## Expanding the ESLint configuration
+## 🛠️ Built With
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React.js
+- JavaScript (ES6)
+- Tailwind CSS
+- CSS3
+- HTML5
+
+```
+src/
+|--/assets/
+├── hero/
+├── App.jsx
+├── main.jsx
+```
+
+
+## ✍️ Author
+
+Himanshu Mali - Frontend Developer
+
+---
+
+⭐ If you like this project, feel free to give it a star.
+
+
+
+
+
+
+
+
+
+
+<img width="1353" height="642" alt="Screenshot (227)" src="https://github.com/user-attachments/assets/feb75140-a87b-4492-a2df-912f7100e49b" />
+
+
+
+# 🛍️ Store-Landing-Page
+
+A modern e-commerce store built with React.js. The application fetches product data from an external API and displays products in a clean, user-friendly interface.
+
+
+
+- Product listing using API
+- Clean and modern UI
+- Product cards with image, title, and price
+- React Components
+- Dynamic data rendering
+- Fast and lightweight
+
+
+
+
+
+## 📂 Project Structure
+
+
+
+
